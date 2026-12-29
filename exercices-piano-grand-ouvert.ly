@@ -30,10 +30,10 @@ opus = "Un exercice qui fait du bien"
   <<
 \clef bass
 \new Voice = "first" {
-\relative { \voiceOne r4 re re re r4 re re re r4 re re re r4 re re re}
+\relative do' { \voiceOne r4 re re re r4 re re re r4 re re re r4 re re re}
 }
 \new Voice = "second" {
-\relative { \voiceTwo sol,1\sustainOn fa\sustainOff\sustainOn mi\sustainOff\sustainOn re\sustainOff\sustainOn }
+\relative { \voiceTwo sol1\sustainOn fa\sustainOff\sustainOn mi\sustainOff\sustainOn re\sustainOff\sustainOn }
 }
 >>
   }
@@ -118,7 +118,7 @@ opus = "Pédale sustain"
 \new Staff {
 \clef treble
 
-  \relative do' {
+  \relative do'' {
     do4 re mi re | mi re do2 |
     do4 re mi re | fa mi re2 |
   }
@@ -126,8 +126,8 @@ opus = "Pédale sustain"
   \new Staff {
 \clef bass
 \relative fa {
-    <do sol>1\sustainOn |<fa do>\sustainOff\sustainOn |
-   <sol re>\sustainOff\sustainOn | <fa do>\sustainOff\sustainOn | 
+    <do sol'>1\sustainOn |<fa do'>\sustainOff\sustainOn |
+   <sol re'>\sustainOff\sustainOn | <fa do'>\sustainOff\sustainOn | 
     }
   }
 >>
@@ -192,8 +192,8 @@ opus = "Dextérité nº1"
   \new Staff {
 \clef bass
 \relative {
-    <la mi>1~ | q | 
-    <fa, do'>~ | q |
+    <la, mi'>1~ | q | 
+    <fa do'>~ | q |
    <sol re'>~ | q |
    <do, sol'>~ | q | 
     }
